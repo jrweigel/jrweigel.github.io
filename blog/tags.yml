@@ -1,0 +1,27 @@
+redesigning-work:
+  label: Redesigning work
+  permalink: /redesigning-work
+  description: Delegation, workflow redesign, operating models and attention.
+
+leading-in-the-ai-era:
+  label: Leading in the AI era
+  permalink: /leading-in-the-ai-era
+  description: Leadership, accountability, teams and human capability.
+
+learning-through-building:
+  label: Learning through building
+  permalink: /learning-through-building
+  description: Hands-on experiments, personal projects and lessons learned.
+
+developing-ai-judgment:
+  label: Developing AI judgment
+  permalink: /developing-ai-judgment
+  description: Evaluation, discernment, learning and decisions with AI.
+
+hello:
+  label: Hello
+  permalink: /hello
+
+intro:
+  label: Intro
+  permalink: /intro

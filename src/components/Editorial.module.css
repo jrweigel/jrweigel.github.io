@@ -285,3 +285,29 @@
 @media (prefers-reduced-motion: reduce) {
   .primaryLink, .textLink { transition: none; }
 }
+
+/* A two-column resource library and case-study collection. */
+.curatedGrid, .workGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: stretch;
+}
+.workFeature {
+  margin-top: 1.35rem;
+  padding: clamp(1.25rem, 3vw, 2.2rem);
+  border: 1px solid var(--coffee-border);
+  border-top: 3px solid var(--coffee-accent);
+  border-radius: 6px;
+  background: var(--ifm-background-surface-color);
+}
+.workFeature p:not(.format) { max-width: 54rem; line-height: 1.65; }
+.workFeature .sectionTitle { margin-bottom: 1rem; }
+.workFeature .heroActions { margin-top: 1.35rem; }
+.workGrid { margin-top: 1.5rem; }
+.workGrid .resourceCard { border-top: 1px solid var(--coffee-border); }
+.workGrid .cardDescription { margin-bottom: 1rem; }
+.workGrid .cardActions { margin-top: auto; }
+@media (max-width: 580px) {
+  .curatedGrid, .workGrid { grid-template-columns: 1fr; }
+}

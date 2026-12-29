@@ -18,7 +18,7 @@ export default function Home() {
             </p>
             <div className={styles.heroActions}>
               <PrimaryLink to="/blog">Read the blog</PrimaryLink>
-              <TextLink to="/resources">Explore tools &amp; resources</TextLink>
+              <TextLink to="/resources">Explore projects &amp; resources</TextLink>
             </div>
           </div>
           <Portrait />
@@ -30,20 +30,10 @@ export default function Home() {
               <Heading as="h2" id="start-here" className={styles.sectionTitle}>Put it into practice</Heading>
               <p>Find a starting point for the work you’re trying to change.</p>
             </div>
-            <TextLink to="/resources">All tools &amp; resources</TextLink>
+            <TextLink to="/resources">All projects &amp; resources</TextLink>
           </div>
           <div className={styles.curatedGrid}>
             {resources.map(resource => <ResourceCard key={resource.id} resource={resource} compact />)}
-          </div>
-        </section>
-
-        <section className={styles.section} aria-labelledby="selected-work">
-          <div className={styles.sectionHeader}>
-            <div>
-              <Heading as="h2" id="selected-work" className={styles.sectionTitle}>Selected work</Heading>
-              <p>What I’ve built, what I learned, and how those experiments shape what I’m building next.</p>
-            </div>
-            <TextLink to="/selected-work">Explore selected work</TextLink>
           </div>
         </section>
 

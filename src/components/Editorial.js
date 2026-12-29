@@ -30,11 +30,12 @@ export function Portrait({className = ''}) {
 
 export function ResourceCard({resource, compact = false}) {
   return (
-    <article className={styles.resourceCard}>
+    <article className={styles.resourceCard} id={resource.id}>
       <p className={styles.format}>{resource.format}</p>
       <Heading as="h3" className={styles.cardTitle}>{resource.title}</Heading>
       <p className={styles.question}>{resource.question}</p>
       <p className={styles.cardDescription}>{resource.description}</p>
+      {!compact && resource.lesson && <p className={styles.cardDescription}><strong>The lesson:</strong> {resource.lesson}</p>}
       {!compact && resource.note && <p className={styles.note}>{resource.note}</p>}
       <div className={styles.cardActions}>
         <PrimaryLink href={resource.href}>{resource.action}</PrimaryLink>

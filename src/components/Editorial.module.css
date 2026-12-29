@@ -311,3 +311,14 @@
 @media (max-width: 580px) {
   .curatedGrid, .workGrid { grid-template-columns: 1fr; }
 }
+
+.guideIntro {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .75rem 2rem;
+}
+.guideIntro > div { flex: 1 1 30rem; }
+.guideIntro > div p { max-width: 48rem; margin: .85rem 0 0; line-height: 1.65; }
+.guideIntro .note { margin: .35rem 0 0; color: var(--ifm-color-primary); }

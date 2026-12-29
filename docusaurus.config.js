@@ -74,8 +74,7 @@ const config = {
         title: 'Fueled by Chaos & Coffee',
         items: [
           {to: '/blog', label: 'Blog', position: 'left'},
-          {to: '/resources', label: 'Tools & Resources', position: 'left'},
-          {to: '/selected-work', label: 'Selected Work', position: 'left'},
+          {to: '/resources', label: 'Projects & Resources', position: 'left'},
           {to: '/about', label: 'About', position: 'left'},
           {
             href: 'https://github.com/jrweigel',
@@ -94,8 +93,7 @@ const config = {
                 label: 'Blog',
                 to: '/blog',
               },
-              {label: 'Tools & Resources', to: '/resources'},
-              {label: 'Selected Work', to: '/selected-work'},
+              {label: 'Projects & Resources', to: '/resources'},
               {label: 'About', to: '/about'},
             ],
           },

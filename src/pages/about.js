@@ -15,15 +15,14 @@ export default function About() {
             <p>I started writing to share the questions I’m wrestling with, the things I’m trying, and the practical tools I’m building. I don’t have all the answers. The point is to keep experimenting, learn from what doesn’t work, and get more deliberate about what comes next.</p>
             <div className={styles.heroActions}>
               <PrimaryLink to="/blog">Read the blog</PrimaryLink>
-              <TextLink to="/selected-work">Explore selected work</TextLink>
+              <TextLink to="/resources">Explore projects &amp; resources</TextLink>
             </div>
           </div>
         </section>
         <section className={styles.section + ' ' + styles.aboutBuilder} aria-labelledby="building">
           <Heading as="h2" id="building" className={styles.sectionTitle}>Building is how I learn</Heading>
           <p>That extends well beyond my day job. Sometimes the project is a tool to help someone rethink their work. Sometimes it’s a LEGO winter village that becomes an interactive digital adventure. There’s something satisfying about imagining something that doesn’t exist and finding a way to make it real.</p>
-          <TextLink to="/blog/frostenburg">Read about Frostenburg</TextLink>
-          <div className={styles.aboutExternal}><TextLink href="https://www.frostenburg.com/">Explore the village</TextLink></div>
+
         </section>
       </main>
     </Layout>

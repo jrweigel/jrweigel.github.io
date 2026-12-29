@@ -23,14 +23,4 @@ export const resources = [
     article: '/blog/attention-funnel',
     articleLabel: 'Read the original article',
   },
-  {
-    id: 'priority-canvas',
-    title: 'Prioritization Canvas',
-    format: 'Interactive tool',
-    question: 'Which work should I focus on next?',
-    description: 'Plot tasks against impact and effort, importance and urgency, or other lenses. Move cards as you exercise judgment. Use the optional Microsoft 365 Copilot prompt or add tasks manually.',
-    action: 'Open Prioritization Canvas',
-    href: 'https://jrweigel.github.io/weekly-priority-canvas/',
-    note: 'Your board is stored in your browser. The optional Copilot workflow opens Microsoft 365 separately.',
-  },
 ];

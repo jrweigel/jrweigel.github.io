@@ -1,7 +1,7 @@
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import {resources} from '../data/resources';
-import {ResourceCard, styles} from '../components/Editorial';
+import {ResourceCard, TextLink, styles} from '../components/Editorial';
 
 export default function Resources() {
   return (
@@ -13,9 +13,18 @@ export default function Resources() {
         </header>
         <section className={styles.librarySection} aria-labelledby="work-questions">
           <Heading as="h2" id="work-questions" className={styles.sectionTitle}>What are you trying to change?</Heading>
-          <div className={styles.resourceGrid}>
+          <div className={styles.curatedGrid}>
             {resources.map(resource => <ResourceCard key={resource.id} resource={resource} />)}
           </div>
+        </section>
+        <section className={styles.section} aria-labelledby="earlier-experiments">
+          <Heading as="h2" id="earlier-experiments" className={styles.sectionTitle}>Earlier experiments</Heading>
+          <article className={styles.workFeature}>
+            <p className={styles.format}>Prototype under review</p>
+            <Heading as="h3" className={styles.cardTitle}>AI Workflow Designer</Heading>
+            <p>An interview-driven way to map your responsibilities and identify where AI could help. It was the starting point for Agency Squad and the inspiration for my current AI operating system reset. I’m revisiting the original approach in light of what I’ve learned.</p>
+            <TextLink to="/selected-work#ai-workflow-designer">Read the story behind the prototype</TextLink>
+          </article>
         </section>
       </main>
     </Layout>

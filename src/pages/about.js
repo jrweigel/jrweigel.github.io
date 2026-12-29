@@ -10,12 +10,12 @@ export default function About() {
           <Portrait />
           <div className={styles.aboutCopy}>
             <Heading as="h1" className={styles.pageTitle}>Hi, I’m Jen.</Heading>
-            <p className={styles.heroIntro}>I work in AI transformation. I’m particularly interested in how AI can help us do better work — not just more work — and what we need to change to make that happen.</p>
+            <p className={styles.heroIntro}>I make complexity useful. I work in AI transformation and help people rethink how work gets done — not just how to do more of it.</p>
             <p>For me, that means getting hands-on: experimenting with real work, figuring out what’s worth delegating, and learning where human judgment and relationships matter most.</p>
             <p>I started writing to share the questions I’m wrestling with, the things I’m trying, and the practical tools I’m building. I don’t have all the answers. The point is to keep experimenting, learn from what doesn’t work, and get more deliberate about what comes next.</p>
             <div className={styles.heroActions}>
               <PrimaryLink to="/blog">Read the blog</PrimaryLink>
-              <TextLink to="/resources">Try the tools</TextLink>
+              <TextLink to="/selected-work">Explore selected work</TextLink>
             </div>
           </div>
         </section>

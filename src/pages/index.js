@@ -32,8 +32,18 @@ export default function Home() {
             </div>
             <TextLink to="/resources">All tools &amp; resources</TextLink>
           </div>
-          <div className={styles.resourceGrid}>
+          <div className={styles.curatedGrid}>
             {resources.map(resource => <ResourceCard key={resource.id} resource={resource} compact />)}
+          </div>
+        </section>
+
+        <section className={styles.section} aria-labelledby="selected-work">
+          <div className={styles.sectionHeader}>
+            <div>
+              <Heading as="h2" id="selected-work" className={styles.sectionTitle}>Selected work</Heading>
+              <p>What I’ve built, what I learned, and how those experiments shape what I’m building next.</p>
+            </div>
+            <TextLink to="/selected-work">Explore selected work</TextLink>
           </div>
         </section>
 

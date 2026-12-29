@@ -1,0 +1,39 @@
+# AI OS — starting-point assessment
+Chapter 1 · Coffee & Chaos · Version 1.0
+
+Use this alone or ask an approved AI tool to interview you. Keep personal and work information separate. Do not submit confidential material to a tool without appropriate approval.
+
+## Assess the five building blocks
+
+Mark Not yet / Sometimes / Consistently. This is not a maturity score. Prioritize actual friction.
+
+| Building block | Question | My answer |
+|---|---|---|
+| Personal context | Can AI understand how I work without repeatedly explaining myself? | |
+| Projects | Can I resume work in a new conversation without reconstructing the history? | |
+| Capabilities | Have I captured effective, repeatable methods for recurring work? | |
+| Standards | Can I explain and test what a good output looks like? | |
+| Delegation | Have I decided what AI should do and what I should own? | |
+
+## Choose one activity
+
+- Recurring activity:
+- Desired outcome:
+- Current friction or repeated rework:
+- Relevant source material:
+- Context AI needs:
+- What good looks like:
+- What I must decide or verify myself:
+
+## Choose a home for the knowledge
+
+Consider local folders, approved cloud storage or an existing shared knowledge system.
+- Candidate location:
+- Can I review, update and export files?
+- Which approved AI tools can read it? Verify access; don't assume.
+- Who else can access it? What information must be excluded?
+- How will I find the current version again?
+
+## Next action
+
+Run the first context experiment with the chosen activity. Retain only context that proves useful.

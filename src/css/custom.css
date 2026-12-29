@@ -1,31 +1,85 @@
-/**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
- */
-
-/* You can override the default Infima variables here. */
+/* Creative Intelligence: warm paper, forest green, burnt orange, and ink. */
 :root {
-  --ifm-color-primary: #0891b2;
-  --ifm-color-primary-dark: #0782a0;
-  --ifm-color-primary-darker: #077b97;
-  --ifm-color-primary-darkest: #06657d;
-  --ifm-color-primary-light: #09a0c4;
-  --ifm-color-primary-lighter: #0aa9cd;
-  --ifm-color-primary-lightest: #0bbfe7;
+  --ifm-color-primary: #365e52;
+  --ifm-color-primary-dark: #30554a;
+  --ifm-color-primary-darker: #2d5046;
+  --ifm-color-primary-darkest: #254239;
+  --ifm-color-primary-light: #3e6a5d;
+  --ifm-color-primary-lighter: #497567;
+  --ifm-color-primary-lightest: #5c8879;
+  --ifm-background-color: #faf7f2;
+  --ifm-background-surface-color: #fffdf9;
+  --ifm-font-color-base: #202b31;
+  --ifm-heading-color: #202b31;
+  --ifm-color-emphasis-300: #dedacf;
+  --ifm-navbar-background-color: #fffdf9;
+  --ifm-navbar-link-color: #202b31;
+  --ifm-navbar-link-hover-color: #9c3d24;
+  --ifm-link-hover-color: #9c3d24;
   --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --docusaurus-highlighted-code-line-bg: rgba(54, 94, 82, 0.10);
+  --coffee-accent: #c45c36;
+  --coffee-border: #dedacf;
 }
 
 [data-theme='dark'] {
-  --ifm-color-primary: #22d3ee;
-  --ifm-color-primary-dark: #0ec5e2;
-  --ifm-color-primary-darker: #0dbbd6;
-  --ifm-color-primary-darkest: #0b9ab0;
-  --ifm-color-primary-light: #44daf1;
-  --ifm-color-primary-lighter: #50ddf2;
-  --ifm-color-primary-lightest: #7ae7f6;
-  --ifm-background-color: #1a1a2e;
-  --ifm-background-surface-color: #16213e;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --ifm-color-primary: #a9d0bf;
+  --ifm-color-primary-dark: #95c5b1;
+  --ifm-color-primary-darker: #88bfa8;
+  --ifm-color-primary-darkest: #65a98e;
+  --ifm-color-primary-light: #b9d9cc;
+  --ifm-color-primary-lighter: #c2dfd3;
+  --ifm-color-primary-lightest: #d7eae3;
+  --ifm-background-color: #202b31;
+  --ifm-background-surface-color: #2a373d;
+  --ifm-font-color-base: #f6f2eb;
+  --ifm-heading-color: #fffaf4;
+  --ifm-color-emphasis-300: #45565d;
+  --ifm-navbar-background-color: #26343a;
+  --ifm-navbar-link-color: #f6f2eb;
+  --ifm-navbar-link-hover-color: #f4ad94;
+  --ifm-link-hover-color: #f4ad94;
+  --docusaurus-highlighted-code-line-bg: rgba(169, 208, 191, 0.12);
+  --coffee-accent: #e48a6d;
+  --coffee-border: #45565d;
+}
+
+.navbar {
+  border-bottom: 1px solid var(--coffee-border);
+  box-shadow: none;
+}
+
+.navbar__brand {
+  color: var(--ifm-heading-color);
+  font-weight: 750;
+}
+
+.navbar__brand:hover {
+  color: var(--ifm-color-primary);
+}
+
+.footer--dark {
+  --ifm-footer-background-color: #202b31;
+  --ifm-footer-color: #f6f2eb;
+  --ifm-footer-title-color: #fffaf4;
+  --ifm-footer-link-color: #d8e8df;
+  --ifm-footer-link-hover-color: #f4ad94;
+}
+
+img.avatar__photo {
+  object-fit: cover;
+  object-position: center 43%;
+  border: 1px solid var(--coffee-border);
+}
+
+/* The primary button remains readable with the light forest accent in dark mode. */
+[data-theme='dark'] .button--primary {
+  --ifm-button-color: #202b31;
+  --ifm-button-background-color: #a9d0bf;
+  --ifm-button-border-color: #a9d0bf;
+}
+
+[data-theme='dark'] .button--primary:hover {
+  --ifm-button-background-color: #b9d9cc;
+  --ifm-button-border-color: #b9d9cc;
 }

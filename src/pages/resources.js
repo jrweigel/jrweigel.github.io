@@ -18,7 +18,10 @@ export default function Resources() {
               <Heading as="h2" id="ai-os-field-guide" className={styles.sectionTitle}>The AI OS Field Guide</Heading>
               <p>A growing, tool-agnostic guide to designing, testing, and maintaining your own AI operating system. Start with how you actually work, then decide what context, instructions, workflows, and agents you need.</p>
             </div>
-            <p className={styles.note}>First chapter in development</p>
+            <div className={styles.heroActions}>
+              <PrimaryLink href="/ai-operating-system/">Read the field guide</PrimaryLink>
+              <TextLink href="/ai-operating-system/downloads/ai-os-field-guide.pdf">Download PDF</TextLink>
+            </div>
           </div>
         </section>
 

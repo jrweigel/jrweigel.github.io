@@ -5,6 +5,7 @@ This repository hosts the Docusaurus site at the root URL and several standalone
 ## Published URLs
 
 * Root blog/site: <https://jrweigel.github.io/>
+* AI OS Field Guide: <https://jrweigel.github.io/ai-operating-system/>
 * Europe travel guide: <https://jrweigel.github.io/Europe2026/>
 * Move the Work: <https://jrweigel.github.io/move-the-work/>
 * Which Tool: <https://jrweigel.github.io/which-tool/>
@@ -109,3 +110,7 @@ The existing GitHub Actions workflow builds and publishes the complete
 Docusaurus `build/` directory. Open a pull request, merge it to `master`, and
 the workflow will publish Heist Table at `/heist-table/`; no paid service is
 required.
+
+## AI OS Field Guide
+
+The growing guide lives at `static/ai-operating-system/`. Chapter Markdown is the source of truth; `scripts/build-ai-os.py` creates the web edition and individual/cumulative PDFs. See `static/ai-operating-system/README.md` for the authoring and release process.

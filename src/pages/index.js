@@ -24,6 +24,18 @@ export default function Home() {
           <Portrait />
         </section>
 
+        <section className={styles.section} aria-labelledby="ai-os-feature">
+          <article className={styles.workFeature} style={{borderTopColor: '#6747b7'}}>
+            <p className={styles.format}>Living field guide · Chapter 1</p>
+            <Heading as="h2" id="ai-os-feature" className={styles.sectionTitle}>Creating Your AI Operating System</Heading>
+            <p>Build AI capabilities that evolve with you. Start with your actual work, test what helps, and retain the knowledge you can reuse across tools.</p>
+            <div className={styles.heroActions}>
+              <PrimaryLink href="/ai-operating-system/">Start the field guide</PrimaryLink>
+              <TextLink href="/ai-operating-system/downloads/ai-os-field-guide.pdf">Download the PDF</TextLink>
+            </div>
+          </article>
+        </section>
+
         <section className={styles.section} aria-labelledby="start-here">
           <div className={styles.sectionHeader}>
             <div>

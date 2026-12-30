@@ -322,3 +322,9 @@
 .guideIntro > div { flex: 1 1 30rem; }
 .guideIntro > div p { max-width: 48rem; margin: .85rem 0 0; line-height: 1.65; }
 .guideIntro .note { margin: .35rem 0 0; color: var(--ifm-color-primary); }
+
+/* Keep the longer About narrative comfortable to read. */
+.aboutStoryHero { align-items: center; }
+.aboutStoryHero .portraitFrame { max-width: 360px; }
+.aboutNarrative { max-width: 50rem; margin-inline: auto; }
+.aboutNarrative .heroActions { margin-top: 1.6rem; }

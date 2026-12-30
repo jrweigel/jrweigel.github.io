@@ -73,14 +73,9 @@ const config = {
       navbar: {
         title: 'Fueled by Chaos & Coffee',
         items: [
-          {to: '/blog', label: 'Blog', position: 'left'},
-          {to: '/resources', label: 'Projects & Resources', position: 'left'},
-          {to: '/about', label: 'About', position: 'left'},
-          {
-            href: 'https://github.com/jrweigel',
-            label: 'GitHub',
-            position: 'right',
-          },
+          {to: '/blog', label: 'Blog', position: 'right'},
+          {to: '/resources', label: 'Projects & Resources', position: 'right'},
+          {to: '/about', label: 'About', position: 'right'},
         ],
       },
       footer: {

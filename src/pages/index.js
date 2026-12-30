@@ -1,39 +1,41 @@
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
-import {PrimaryLink, TextLink, Portrait, ResourceCard, FeaturedArticle, styles} from '../components/Editorial';
+import Link from '@docusaurus/Link';
+import {TextLink, FeaturedArticle, styles} from '../components/Editorial';
 import {resources} from '../data/resources';
 import {featuredWriting} from '../data/featuredWriting';
 
 export default function Home() {
+  const moveTheWork = resources.find(resource => resource.id === 'move-the-work');
   return (
     <Layout title="Home" description="Making sense of AI, work, and everything breaking in between. Articles, experiments, and practical resources from Jen.">
       <main className={styles.page}>
-        <section className={styles.hero}>
-          <div className={styles.heroCopy}>
-            <Heading as="h1" className={styles.heroTitle}>
-              Making sense of AI, work, and everything breaking in between.
-            </Heading>
-            <p className={styles.heroIntro}>
-              I’m Jen. I work in AI transformation and spend a lot of time experimenting with how AI changes the way we work, learn, and build. This is where I share what I’m learning — and the practical tools I’m building along the way.
-            </p>
-            <div className={styles.heroActions}>
-              <PrimaryLink to="/blog">Read the blog</PrimaryLink>
-              <TextLink to="/resources">Explore projects &amp; resources</TextLink>
-            </div>
+        <section className={styles.hero} aria-labelledby="home-title">
+          <Heading as="h1" id="home-title" className={styles.heroTitle}>Making sense of AI, work, and everything breaking in between.</Heading>
+          <p className={styles.homeIntro}>Experiments, ideas and things worth building.</p>
+          <div className={styles.featureTiles}>
+            <Link to="/resources#ai-os-field-guide" className={styles.featureTile + ' ' + styles.tileLime}>
+              <Heading as="h2" className={styles.tileTitle}>The AI OS<br />Field Guide</Heading>
+              <div className={styles.tileMeta}>
+                <span>First chapter in development</span>
+                <span aria-hidden="true" className={styles.tileArrow}>↗</span>
+              </div>
+            </Link>
+            <a href={moveTheWork.href} className={styles.featureTile + ' ' + styles.tileGreen}>
+              <Heading as="h2" className={styles.tileTitle}>Move the Work</Heading>
+              <div className={styles.tileMeta}>
+                <span>Choose one workflow to redesign</span>
+                <span aria-hidden="true" className={styles.tileArrow}>↗</span>
+              </div>
+            </a>
           </div>
-          <Portrait />
-        </section>
-
-        <section className={styles.section} aria-labelledby="start-here">
-          <div className={styles.sectionHeader}>
-            <div>
-              <Heading as="h2" id="start-here" className={styles.sectionTitle}>Put it into practice</Heading>
-              <p>Find a starting point for the work you’re trying to change.</p>
-            </div>
+          <div className={styles.homeLinks}>
             <TextLink to="/resources">All projects &amp; resources</TextLink>
+            <TextLink to="/resources#attention-funnel">The Attention Funnel</TextLink>
           </div>
-          <div className={styles.curatedGrid}>
-            {resources.map(resource => <ResourceCard key={resource.id} resource={resource} compact />)}
+          <div className={styles.homeAuthor}>
+            <Link to="/about" aria-label="About Jen"><img src="/img/jen-headshot.webp" alt="Jen" width="52" height="52" className={styles.homeAuthorPhoto} /></Link>
+            <p>I’m <Link to="/about">Jen</Link>. I work in AI transformation and share what I’m learning about how AI changes the way we work, learn, and build.</p>
           </div>
         </section>
 

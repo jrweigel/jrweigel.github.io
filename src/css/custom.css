@@ -1,85 +1,118 @@
-/* Creative Intelligence: warm paper, forest green, burnt orange, and ink. */
+/* Creative Editorial — palette sampled from the approved color reference. */
 :root {
-  --ifm-color-primary: #365e52;
-  --ifm-color-primary-dark: #30554a;
-  --ifm-color-primary-darker: #2d5046;
-  --ifm-color-primary-darkest: #254239;
-  --ifm-color-primary-light: #3e6a5d;
-  --ifm-color-primary-lighter: #497567;
-  --ifm-color-primary-lightest: #5c8879;
-  --ifm-background-color: #faf7f2;
-  --ifm-background-surface-color: #fffdf9;
-  --ifm-font-color-base: #202b31;
-  --ifm-heading-color: #202b31;
-  --ifm-color-emphasis-300: #dedacf;
-  --ifm-navbar-background-color: #fffdf9;
-  --ifm-navbar-link-color: #202b31;
-  --ifm-navbar-link-hover-color: #9c3d24;
-  --ifm-link-hover-color: #9c3d24;
+  --coffee-navy: #123458;
+  --coffee-teal: #4e8d9c;
+  --coffee-green: #85c79a;
+  --coffee-lime: #edf7bd;
+  --coffee-paper: #faf9f4;
+  --coffee-border: #cdd9d5;
+  --coffee-accent: var(--coffee-teal);
+  --coffee-gutter: clamp(1.25rem, 5vw, 3.75rem);
+  --coffee-content-width: 1200px;
+
+  --ifm-font-family-base: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --ifm-heading-font-family: var(--ifm-font-family-base);
+  --ifm-heading-font-weight: 700;
+  --ifm-font-size-base: 100%;
+  --ifm-line-height-base: 1.65;
+  --ifm-color-primary: #123458;
+  --ifm-color-primary-dark: #102f50;
+  --ifm-color-primary-darker: #0f2c4b;
+  --ifm-color-primary-darkest: #0a2440;
+  --ifm-color-primary-light: #20466d;
+  --ifm-color-primary-lighter: #2c5279;
+  --ifm-color-primary-lightest: #3a6489;
+  --ifm-background-color: var(--coffee-paper);
+  --ifm-background-surface-color: #fffefa;
+  --ifm-font-color-base: var(--coffee-navy);
+  --ifm-heading-color: var(--coffee-navy);
+  --ifm-color-emphasis-300: var(--coffee-border);
+  --ifm-navbar-background-color: var(--coffee-paper);
+  --ifm-navbar-link-color: var(--coffee-navy);
+  --ifm-navbar-link-hover-color: #2c6474;
+  --ifm-link-color: #245e70;
+  --ifm-link-hover-color: var(--coffee-navy);
   --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(54, 94, 82, 0.10);
-  --coffee-accent: #c45c36;
-  --coffee-border: #dedacf;
+  --docusaurus-highlighted-code-line-bg: rgba(78, 141, 156, 0.12);
+  --coffee-button-background: var(--coffee-navy);
+  --coffee-button-hover: #20466d;
+  --coffee-button-text: #fffefa;
 }
 
 [data-theme='dark'] {
-  --ifm-color-primary: #a9d0bf;
-  --ifm-color-primary-dark: #95c5b1;
-  --ifm-color-primary-darker: #88bfa8;
-  --ifm-color-primary-darkest: #65a98e;
-  --ifm-color-primary-light: #b9d9cc;
-  --ifm-color-primary-lighter: #c2dfd3;
-  --ifm-color-primary-lightest: #d7eae3;
-  --ifm-background-color: #202b31;
-  --ifm-background-surface-color: #2a373d;
-  --ifm-font-color-base: #f6f2eb;
-  --ifm-heading-color: #fffaf4;
-  --ifm-color-emphasis-300: #45565d;
-  --ifm-navbar-background-color: #26343a;
-  --ifm-navbar-link-color: #f6f2eb;
-  --ifm-navbar-link-hover-color: #f4ad94;
-  --ifm-link-hover-color: #f4ad94;
-  --docusaurus-highlighted-code-line-bg: rgba(169, 208, 191, 0.12);
-  --coffee-accent: #e48a6d;
-  --coffee-border: #45565d;
+  --ifm-color-primary: var(--coffee-green);
+  --ifm-color-primary-dark: #76ba8c;
+  --ifm-color-primary-darker: #68ae80;
+  --ifm-color-primary-darkest: #4f976b;
+  --ifm-color-primary-light: #a0d8af;
+  --ifm-color-primary-lighter: #b8e3c3;
+  --ifm-color-primary-lightest: #d9f2df;
+  --ifm-background-color: #0d263f;
+  --ifm-background-surface-color: #153550;
+  --ifm-font-color-base: #edf4ed;
+  --ifm-heading-color: #f7faee;
+  --ifm-color-emphasis-300: #36576b;
+  --ifm-navbar-background-color: #0d263f;
+  --ifm-navbar-link-color: #edf4ed;
+  --ifm-navbar-link-hover-color: var(--coffee-lime);
+  --ifm-link-color: var(--coffee-green);
+  --ifm-link-hover-color: var(--coffee-lime);
+  --docusaurus-highlighted-code-line-bg: rgba(133, 199, 154, 0.15);
+  --coffee-accent: var(--coffee-green);
+  --coffee-border: #36576b;
+  --coffee-button-background: var(--coffee-green);
+  --coffee-button-hover: var(--coffee-lime);
+  --coffee-button-text: var(--coffee-navy);
 }
 
 .navbar {
   border-bottom: 1px solid var(--coffee-border);
   box-shadow: none;
+  height: auto;
+  min-height: 4.5rem;
+  padding: 1rem var(--coffee-gutter);
 }
-
-.navbar__brand {
-  color: var(--ifm-heading-color);
-  font-weight: 750;
-}
-
-.navbar__brand:hover {
-  color: var(--ifm-color-primary);
+.navbar__inner { max-width: calc(var(--coffee-content-width) - 2 * var(--coffee-gutter)); margin-inline: auto; }
+.navbar__brand { color: var(--ifm-heading-color); font-weight: 750; letter-spacing: -.035em; }
+.navbar__brand:hover { color: var(--ifm-link-hover-color); }
+.navbar__title { font-size: clamp(1.02rem, 1.8vw, 1.35rem); }
+.navbar__link { font-size: .96rem; font-weight: 550; }
+.navbar__link--active { font-weight: 700; text-decoration-color: var(--coffee-accent); text-underline-offset: .4em; text-decoration-line: underline; }
+.navbar__items--right { gap: .2rem; }
+.navbar__toggle { color: var(--ifm-heading-color); }
+@media (max-width: 996px) {
+  .navbar { min-height: 3.75rem; padding-block: .7rem; }
+  .navbar__inner { max-width: none; }
+  .navbar__brand { min-width: 0; }
+  .navbar__title { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 }
 
 .footer--dark {
-  --ifm-footer-background-color: #202b31;
-  --ifm-footer-color: #f6f2eb;
-  --ifm-footer-title-color: #fffaf4;
-  --ifm-footer-link-color: #d8e8df;
-  --ifm-footer-link-hover-color: #f4ad94;
+  --ifm-footer-background-color: var(--coffee-navy);
+  --ifm-footer-color: #f1f7ee;
+  --ifm-footer-title-color: #fffefa;
+  --ifm-footer-link-color: #dcebe1;
+  --ifm-footer-link-hover-color: var(--coffee-lime);
 }
-
 img.avatar__photo {
   object-fit: cover;
   object-position: center 43%;
   border: 1px solid var(--coffee-border);
 }
-
-/* The primary button remains readable with the light forest accent in dark mode. */
-[data-theme='dark'] .button--primary {
-  --ifm-button-color: #202b31;
-  --ifm-button-background-color: #a9d0bf;
-  --ifm-button-border-color: #a9d0bf;
+.button--primary {
+  --ifm-button-color: var(--coffee-button-text);
+  --ifm-button-background-color: var(--coffee-button-background);
+  --ifm-button-border-color: var(--coffee-button-background);
 }
-
-[data-theme='dark'] .button--primary:hover {
-  --ifm-button-background-color: #b9d9cc;
-  --ifm-button-border-color: #b9d9cc;
+.button--primary:hover {
+  --ifm-button-color: var(--coffee-button-text);
+  --ifm-button-background-color: var(--coffee-button-hover);
+  --ifm-button-border-color: var(--coffee-button-hover);
 }
+.markdown h1, .markdown h2, .markdown h3, .blog-post-page article header h1 {
+  letter-spacing: -.035em;
+  line-height: 1.16;
+}
+.markdown p, .markdown li { line-height: 1.75; }
+.markdown blockquote { border-left-color: var(--coffee-accent); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--coffee-accent); outline-offset: 3px; }

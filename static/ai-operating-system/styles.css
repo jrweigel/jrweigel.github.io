@@ -64,3 +64,8 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;paddin
 footer a{color:white}
 @media(max-width:760px){.hero-inner{grid-template-columns:1fr}.desktop{max-width:360px;transform:none}.site-nav{align-items:flex-start;flex-direction:column}.site-nav nav{gap:.8rem 1rem}.downloads,.chapter .window:nth-of-type(3) ol{grid-template-columns:1fr}.chapter-header .actions{margin-bottom:.5rem}.window{box-shadow:3px 3px 0 var(--ink)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Copyable prompts are distinct from explanatory text. */
+.prompt-box{margin:1.2rem 0;padding:1rem 1.25rem;background:var(--lilac);border:var(--line);border-top:.5rem solid var(--purple)}
+.chapter .window-body .prompt-box h3{margin:0 0 .75rem}
+.prompt-box p:last-child{margin-bottom:0}

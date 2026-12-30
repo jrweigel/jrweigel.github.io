@@ -1,53 +1,61 @@
 # Chapter 1: Start with the work, not the tools
 
-## Understand | Build a system, not a collection of tools.
+## Understand | Build a living system, not a collection of tools.
 
 Every time you start a conversation or switch AI tools, how much do you have to explain again? Your responsibilities, preferences, projects, expectations and decisions.
 
-An AI operating system is the way you organize the knowledge, context, capabilities and standards that help you work effectively with AI. It's not another product to install. It's a system you own, even as the tools you use change.
+An AI operating system is the way you organize the knowledge, context, capabilities and standards that help you work effectively with AI. It's not another product to install or a one-time setup. It should get better as you use it.
 
 ### Tool-centered vs. system-centered
 
 - **Tool-centered:** Context, project history and instructions live separately inside each AI tool. Switching tools can mean rebuilding.
-- **System-centered:** Maintain reusable context and standards outside individual tools. Give approved tools access to the relevant pieces, and verify that they can actually use them.
+- **System-centered:** Maintain shared knowledge outside individual tools. Give approved tools access to relevant pieces, verify access and carry useful learning forward.
 
 ### Design principles
 
-- **Own your knowledge.** Keep important context, decisions and learning in a place you can review, update and export.
+- **Own your knowledge.** Keep important context, decisions and learning somewhere you can review, update and export.
 - **Start with the outcome.** Understand the work and what good looks like before choosing how AI helps.
-- **Build for change.** Tools, responsibilities and capabilities evolve. Keep components separate so you can revise one without rebuilding the rest.
+- **Build for change.** Keep components separate so you can adapt as tools and responsibilities evolve.
+- **Learn as you work.** Capture learning as a byproduct of real work. Reuse the updated context next time, even in a different AI tool.
 
 ## Design | Five building blocks. One evolving system.
 
-You don't need all five on day one. Start where you have friction, and improve the pieces together as you learn.
+Start with one piece. Build habits you don't have yet, and improve the system as you work.
 
-- **Personal context:** What does AI need to know about me? Capture responsibilities, priorities, preferences and judgment. Example: a working manual.
-- **Projects:** What am I trying to accomplish? Capture objectives, inputs, decisions and current state. Example: a project folder.
-- **Capabilities:** What work do I repeatedly need to do? Capture methods you can reuse. Example: a repeatable meeting-brief workflow.
-- **Standards:** How do I know if the work is good? Capture quality criteria, examples and decision boundaries. Example: a brief review checklist.
-- **Delegation:** Who or what should do the work? Decide where you lead, collaborate or delegate. Example: AI prepares the brief; you decide how to act.
+- **Personal context:** A working manual: role, priorities, voice, preferences and judgment. Update it as you learn and your responsibilities change.
+- **Projects:** Objectives, sources, decisions, status and next steps. Keep them current throughout active work; archive completed projects.
+- **Capabilities:** Build reusable habits you may not have yet: prepare a meeting brief beforehand, then capture decisions and actions afterward.
+- **Standards:** Define what good looks like. Prep: surface the decision and open questions. Recap: verify decisions, owners and deadlines against notes; flag gaps.
+- **Delegation:** Decide what to lead, collaborate on or delegate. AI drafts the recap; you verify decisions and confirm commitments.
 
-### Continuous learning and maintenance
+### Make learning cumulative
 
-Retain helpful feedback, test whether your system still delivers value, and update or retire pieces as your work changes. More automation isn't the goal. Useful, reliable work is.
+Whatever tool you use, close out meaningful sessions by routing useful learning: lasting preferences to your manual, project decisions to the active project. Leave one-off feedback out. Periodically reassess what's still useful.
 
-## Build | Run your first context experiment.
+### Session closeout prompt
 
-Choose one recurring activity, like a weekly update or meeting brief. Allow 20–30 minutes. Set your evaluation criteria before starting, and use only information your AI tool is approved to handle.
+Before we finish, what did we learn? Separate durable preferences, project updates and one-off feedback. Propose the smallest useful edits to the right files. Ask for approval before writing; verify changes or give me the exact edits to apply myself.
 
-- **Baseline:** Ask AI for help as you normally would. Save the request and output.
-- **Diagnose:** What did it miss or assume? Identify the context a capable colleague would have needed.
-- **Make it explicit:** Write down the relevant outcome, audience, constraints and what good looks like. Keep it short.
-- **Retest:** In a fresh conversation using the same AI tool and model, repeat the original request with the added context. Keep other inputs the same.
-- **Compare:** Use the same criteria for both outputs: accuracy, relevance, fit to the outcome and correction or rework required. Check the claims yourself; one trial is a signal, not proof.
-- **Retain:** Save the context that helped in an approved, accessible location outside the conversation. Note what didn't improve. Don't turn a one-off detail into a permanent instruction.
+## Build | Create your first working manual.
 
-### Example: weekly project update
+Start with an AI-led interview, not a blank template. Allow 20-30 minutes for a starter version; keep expanding it through real work.
 
-Instead of “Draft a project update,” add the audience, the decision or action needed, the current facts, and a standard: distinguish confirmed progress from risks and don't invent dates. Compare the two drafts before deciding what to keep.
+### Before you start
 
-### Your first milestone
+Choose an approved, accessible home for your manual outside the conversation. If you can, save the original request and output from a real task to compare later.
 
-You have one tested piece of reusable context, a real work activity to build on, and a potential home for your knowledge. If the additional context didn't help, record why and try a narrower change.
+### Working manual interview prompt
 
-Next: build your personal working manual.
+Interview me to create a concise, portable working manual that helps AI collaborate with me. Ask targeted questions in manageable batches about my role, responsibilities, priorities, recurring work and friction, communication voice, working preferences, decision-making, quality expectations and what I want to delegate.
+
+Probe vague answers; ask for examples of good and poor work and where I need to retain judgment. Distinguish enduring preferences from current priorities and project-specific details. Don't invent information or collect secrets or unnecessary sensitive information.
+
+Draft a self-contained Markdown working manual with clear sections. Flag gaps and assumptions; ask me to review and approve it. Help me save the approved version to my chosen location. If you cannot write there, give me the complete text to save myself.
+
+### Put it to work
+
+- **Review and save:** Correct assumptions, keep the useful context, and verify the saved file.
+- **Test:** Repeat the request in a fresh conversation with the same tool/model; reference or attach the saved manual. Compare relevance, accuracy and rework.
+- **Keep learning:** After meaningful sessions, use the closeout prompt on page 2 to propose and retain useful improvements.
+
+Next: give your projects a home.

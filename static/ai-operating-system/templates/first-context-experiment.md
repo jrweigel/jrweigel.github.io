@@ -1,7 +1,7 @@
 # AI OS — first context experiment
-Chapter 1 · Coffee & Chaos · Version 1.0
+Chapter 1 · Coffee & Chaos · Version 1.1
 
-Goal: learn whether making relevant context explicit helps AI produce better work on one real task. Allow 20–30 minutes. Use only approved tools and appropriately handled information.
+Optional companion to the working manual interview. Goal: learn whether making relevant context explicit helps AI produce better work on one real task. Allow 20–30 minutes. Use only approved tools and appropriately handled information.
 
 ## 1. Set up
 - Activity:
@@ -31,7 +31,7 @@ What did it miss or assume? What would a capable colleague know?
 - Definition of good work:
 
 ## 4. Retest
-Use a fresh conversation, same tool/model, original request and source material plus the added context. Keep other inputs constant where possible.
+Use a fresh conversation, same tool/model, original request and source material plus the approved working manual or the relevant added context. Keep other inputs constant where possible.
 - Added context:
 - Output or saved location:
 - Corrections required:

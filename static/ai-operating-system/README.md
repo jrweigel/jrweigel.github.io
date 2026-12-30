@@ -1,6 +1,6 @@
 # Maintaining the AI OS field guide
 
-The Markdown chapter files in `chapters/` are the source of truth for the web edition and the PDF. Templates in `templates/` are linked from the landing page.
+The Markdown chapter files in `chapters/` are the source of truth for the web edition and the PDF. Templates in `templates/` are linked from the landing page. The working manual interview and session closeout prompt downloads are generated from their named sections in Chapter 1.
 
 ## Add or revise a chapter
 1. Edit the chapter Markdown or add the next numbered file, e.g. `02-personal-context.md`.

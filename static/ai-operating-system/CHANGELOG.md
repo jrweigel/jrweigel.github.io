@@ -1,5 +1,10 @@
 # AI OS field guide release notes
 
+## 1.1 — Chapter 1 review revision
+- Treat the AI OS as a continuously improving system with cross-tool session closeout, review and verified write-back.
+- Make active project maintenance and archiving explicit; explain meeting preparation, recap and standards.
+- Make the AI-led working manual interview the primary build. Include downloadable interview and closeout prompts; retain the original worksheets as optional tools.
+
 ## 1.0 — Chapter 1
 - First edition: three pages on understanding, designing and starting your AI operating system.
 - Starting-point assessment and first context experiment included as Markdown templates.

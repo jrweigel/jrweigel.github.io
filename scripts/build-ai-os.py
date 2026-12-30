@@ -76,9 +76,9 @@ def setup(c, chapter, mode, n, global_n):
     rect(c,42,76,120,23,ACCENTS[(n-1)%len(ACCENTS)],INK)
     label(c,49,82,f"{chapter:02d} / {mode}")
     line(c,42,817,666,817,INK,.8)
-    label(c,42,829,"COFFEE & CHAOS  /  VERSION 1.0")
+    label(c,42,829,"COFFEE & CHAOS  /  VERSION 1.1")
     text(c,570,826,f"PAGE {global_n:02d}",12,"Courier-Bold")
-    text(c,42,842,"Worksheets: jrweigel.github.io/ai-operating-system",9,"Courier",PURPLE)
+    text(c,42,842,"Prompts and worksheets: jrweigel.github.io/ai-operating-system",9,"Courier",PURPLE)
     c.linkURL(URL,(42,H-853,450,H-839),relative=0,thickness=0)
 
 def split_blocks(blocks):
@@ -107,7 +107,7 @@ def bullet_label(s):
 def page1(c,headline,blocks):
     y=heading(c,headline,110,38)
     intro, groups=split_blocks(blocks)
-    for b in intro: y=para(c,42,y,624,b,16,21)+10
+    for b in intro: y=para(c,42,y,624,b,16,20)+8
     y+=6
     label(c,42,y,groups[0][0]); y+=24
     # Comparison is the main visual, with actual relationship diagrams.
@@ -138,54 +138,60 @@ def page1(c,headline,blocks):
     y+=bh+23
     label(c,42,y,groups[1][0]); y+=23
     for i,s in enumerate(groups[1][1]):
-        rect(c,42,y+4,6,23,[TEAL,PINK,YELLOW][i])
-        y=para(c,58,y,608,s,15,19)+12
+        rect(c,42,y+4,6,23,[TEAL,PINK,YELLOW,LAV][i])
+        y=para(c,58,y,608,s,15,19)+9
     return y
 
 def page2(c,headline,blocks):
     y=heading(c,headline,110,38)
     intro,groups=split_blocks(blocks)
-    for b in intro: y=para(c,42,y,624,b,16,21)+13
-    for i,s in enumerate(groups[0][1]):
-        name,body=bullet_label(s)
-        h=76
+    for b in intro: y=para(c,42,y,624,b,15,19)+10
+    for i,item in enumerate(groups[0][1]):
+        name,body=bullet_label(item)
+        h=68
         rect(c,42,y,624,h,"#F8F5EC",INK,1)
         rect(c,42,y,145,h,ACCENTS[i],INK,1)
-        text(c,54,y+11,f"0{i+1}",12,"Courier-Bold")
-        para(c,54,y+30,120,name,15,17,font="Helvetica-Bold")
-        end=para(c,202,y+12,450,body,15,19)
-        assert end<y+h-5,(name,end,y+h)
-        y+=h+10
-    y+=5
-    body=groups[1][1][0]
-    rect(c,42,y,624,100,LAV,INK)
-    label(c,55,y+11,groups[1][0])
-    end=para(c,55,y+30,598,body,15,19)
-    assert end<y+97
-    return y+100
+        text(c,54,y+7,f"0{i+1}",12,"Courier-Bold")
+        end_title=para(c,54,y+24,120,name,15,17,font="Helvetica-Bold")
+        end=para(c,202,y+8,450,body,14.5,17.5)
+        assert end<y+h-4 and end_title<y+h-4,(name,end,y+h)
+        y+=h+7
+    y+=6
+    label(c,42,y,groups[1][0]); y+=19
+    y=para(c,42,y,624,groups[1][1][0],14,17.5)+12
+    # A practical reusable prompt follows the routing explanation.
+    body=groups[2][1][0]
+    h=106
+    rect(c,42,y,624,h,LAV,INK)
+    rect(c,42,y,624,25,PURPLE,INK)
+    label(c,54,y+8,groups[2][0],"#FFFFFF")
+    end=para(c,54,y+34,600,body,14,17.5)
+    assert end<y+h-7, (end,y+h)
+    return y+h
 
 def page3(c,headline,blocks):
     y=heading(c,headline,110,38)
     intro,groups=split_blocks(blocks)
-    for b in intro: y=para(c,42,y,624,b,15,19)+9
-    # 2 columns x 3 rows. Row-major reading order is explicit.
-    cardw=304; cardh=114
-    for i,s in enumerate(groups[0][1]):
-        x=42+(i%2)*320; cy=y+(i//2)*(cardh+10); name,body=bullet_label(s)
-        rect(c,x,cy,cardw,cardh,"#F8F5EC",INK,1)
-        rect(c,x,cy,cardw,25,ACCENTS[i%len(ACCENTS)],INK,1)
-        label(c,x+10,cy+8,f"{i+1:02d} / {name}")
-        end=para(c,x+10,cy+34,cardw-20,body,13.1,16.1)
-        assert end<cy+cardh-5,(name,end,cy+cardh)
-    y+=3*(cardh+10)+5
-    label(c,42,y,groups[1][0]); y+=19
-    y=para(c,42,y,624,groups[1][1][0],14,18)+13
-    rect(c,42,y,624,90,TEAL,INK)
-    label(c,54,y+8,groups[2][0])
-    end=para(c,54,y+26,600,groups[2][1][0],13.5,17)
-    assert end<y+85
-    y+=90+5
-    if len(groups[2][1])>1: y=para(c,42,y,624,groups[2][1][1],13,17,font="Helvetica-Bold")
+    for b in intro: y=para(c,42,y,624,b,15,19)+12
+    label(c,42,y,groups[0][0]); y+=20
+    y=para(c,42,y,624,groups[0][1][0],14,17.5)+13
+    # The exact interview prompt is readable and copyable; download from site.
+    h=310
+    rect(c,42,y,624,h,"#F6F0E6",INK)
+    rect(c,42,y,624,28,PURPLE,INK)
+    label(c,54,y+9,groups[1][0],"#FFFFFF")
+    py=y+39
+    for p in groups[1][1]:
+        py=para(c,54,py,600,p,15,20)+10
+    assert py<y+h-6,(py,y+h)
+    y+=h+14
+    label(c,42,y,groups[2][0]); y+=20
+    for i,entry in enumerate(groups[2][1]):
+        if entry.startswith("Next:"):
+            y=para(c,42,y,624,entry,13,17,font="Helvetica-Bold")+4
+        else:
+            rect(c,42,y+3,6,20,ACCENTS[i%len(ACCENTS)])
+            y=para(c,57,y,609,entry,14,17.5)+8
     return y
 
 def generic_page(c,headline,blocks):
@@ -208,11 +214,18 @@ def generic_page(c,headline,blocks):
 
 def html_blocks(blocks):
     out=[]
+    prompt=False
     for b in blocks:
-        if b.startswith("### "): out.append("<h3>"+escape(b[4:])+"</h3>")
+        if b.startswith("### "):
+            if prompt: out.append("</div>"); prompt=False
+            name=b[4:]
+            if name in ("Session closeout prompt","Working manual interview prompt"):
+                out.append('<div class="prompt-box"><h3>'+escape(name)+"</h3>"); prompt=True
+            else: out.append("<h3>"+escape(name)+"</h3>")
         elif b.startswith("- "):
             out.append("<ol>"+"".join("<li>"+inline(x[2:])+"</li>" for x in b.splitlines() if x.startswith("- "))+"</ol>")
         else: out.append("<p>"+inline(b)+"</p>")
+    if prompt: out.append("</div>")
     return "".join(out)
 
 def main():
@@ -239,14 +252,23 @@ def main():
         writer.append(str(pdf))
         cards.append(f'<a class="chapter-card" href="#chapter-{i:02d}"><span>CHAPTER {i:02d}</span><strong>{escape(title.split(": ",1)[1])}</strong><span>Read chapter &#8594;</span></a>')
         html_chapters.append(f'<article id="chapter-{i:02d}" class="chapter"><header class="chapter-header"><h2>{escape(title)}</h2><div class="actions"><a class="button" href="downloads/{pdf.name}" download>Download chapter PDF</a><a class="plain" href="chapters/{path.name}" download>Markdown source</a></div></header>'+''.join(f'<section class="window"><div class="bar"><span>{escape(mode)}</span><span aria-hidden="true">▪ ▪ ▪</span></div><div class="window-body"><h3 class="headline">{escape(headline)}</h3>{html_blocks(blocks)}</div></section>' for mode,headline,blocks in sections)+'</article>')
+    # The actual prompt text comes from the chapter, so downloads cannot drift.
+    _, first_sections=parse(chapters[0])
+    for section_idx, group_title, filename in [
+        (1,"Session closeout prompt","session-closeout.md"),
+        (2,"Working manual interview prompt","working-manual-interview.md")
+    ]:
+        _, groups=split_blocks(first_sections[section_idx][2])
+        body=next(parts for title,parts in groups if title==group_title)
+        (BASE/"templates"/filename).write_text("# "+group_title+"\n\n"+"\n\n".join(body)+"\n",encoding="utf-8")
     with open(downloads/"ai-os-field-guide.pdf","wb") as f: writer.write(f)
     html='''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A practical, tool-agnostic field guide to building AI capabilities that evolve with you."><title>Creating Your AI Operating System | Coffee &amp; Chaos</title><link rel="stylesheet" href="styles.css"></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-nav"><a class="brand" href="/">Fueled by Chaos &amp; Coffee</a><nav aria-label="Main navigation"><a href="/blog">Blog</a><a href="/resources">Projects &amp; Resources</a><a href="/about">About</a></nav></header>
-<main id="main"><section class="hero window"><div class="bar"><span>COFFEE &amp; CHAOS / FIELD GUIDE</span><span aria-hidden="true">▪ ▪ ▪</span></div><div class="hero-inner"><div><p class="eyebrow">A living field guide · Version 1.0</p><h1>Creating your <em>AI operating system.</em></h1><p class="intro">Build AI capabilities that evolve with you, not a collection of tools that you have to keep rebuilding.</p><div class="actions"><a class="button" href="#chapters">Start reading</a><a class="button secondary" href="downloads/ai-os-field-guide.pdf" download>Download the field guide (PDF)</a></div></div><div class="desktop" aria-hidden="true"><div class="folder mint">CONTEXT</div><div class="folder gold">PROJECTS</div><div class="folder pink">CAPABILITIES</div><div class="folder lilac">STANDARDS</div><div class="folder mint">DELEGATION</div><div class="desktop-line">↻ LEARN / UPDATE / RETAIN</div></div></div></section>
+<main id="main"><section class="hero window"><div class="bar"><span>COFFEE &amp; CHAOS / FIELD GUIDE</span><span aria-hidden="true">▪ ▪ ▪</span></div><div class="hero-inner"><div><p class="eyebrow">A living field guide · Version 1.1</p><h1>Creating your <em>AI operating system.</em></h1><p class="intro">Build AI capabilities that evolve with you, not a collection of tools that you have to keep rebuilding.</p><div class="actions"><a class="button" href="#chapters">Start reading</a><a class="button secondary" href="downloads/ai-os-field-guide.pdf" download>Download the field guide (PDF)</a></div></div><div class="desktop" aria-hidden="true"><div class="folder mint">CONTEXT</div><div class="folder gold">PROJECTS</div><div class="folder pink">CAPABILITIES</div><div class="folder lilac">STANDARDS</div><div class="folder mint">DELEGATION</div><div class="desktop-line">↻ LEARN / UPDATE / RETAIN</div></div></div></section>
 <section id="chapters" class="catalog" aria-labelledby="catalog-title"><div><h2 id="catalog-title">Chapters</h2><p>Each installment contains a mental model, design choices and a concrete exercise. The cumulative PDF grows as chapters are released.</p></div><div class="chapter-grid">'''+''.join(cards)+'''</div></section>
-<section class="toolkit window"><div class="bar"><span>STARTER WORKSHEETS</span></div><div class="window-body"><h2>Put it into practice</h2><p>Complete these yourself or work through them with an approved AI tool. Save the results somewhere you can reuse.</p><div class="downloads"><a href="templates/starting-point-assessment.md" download><strong>Starting-point assessment</strong><span>Markdown ↓</span></a><a href="templates/first-context-experiment.md" download><strong>First context experiment</strong><span>Markdown ↓</span></a></div></div></section>'''+''.join(html_chapters)+'''<aside class="evidence"><strong>About this guide.</strong> It is informed by firsthand work building, testing and maintaining AI systems. The Chapter 1 exercise has not been broadly validated. Use your own results to guide decisions. <a href="CHANGELOG.md">Release notes</a></aside></main><footer><a href="/">Coffee &amp; Chaos</a><span>Written by Jen · Built to evolve</span></footer></body></html>'''
+<section class="toolkit window"><div class="bar"><span>STARTER PROMPTS AND WORKSHEETS</span></div><div class="window-body"><h2>Put it into practice</h2><p>Use the interview to create your working manual. Use the closeout prompt to carry useful learning forward into your system. The worksheets are optional aids.</p><div class="downloads"><a href="templates/working-manual-interview.md" download><strong>Working manual interview prompt</strong><span>Markdown ↓</span></a><a href="templates/session-closeout.md" download><strong>Session closeout prompt</strong><span>Markdown ↓</span></a><a href="templates/starting-point-assessment.md" download><strong>Starting-point assessment (optional)</strong><span>Markdown ↓</span></a><a href="templates/first-context-experiment.md" download><strong>First context experiment (optional)</strong><span>Markdown ↓</span></a></div></div></section>'''+''.join(html_chapters)+'''<aside class="evidence"><strong>About this guide.</strong> It is informed by firsthand work building, testing and maintaining AI systems. The Chapter 1 exercise has not been broadly validated. Use your own results to guide decisions. <a href="CHANGELOG.md">Release notes</a></aside></main><footer><a href="/">Coffee &amp; Chaos</a><span>Written by Jen · Built to evolve</span></footer></body></html>'''
     (BASE/"index.html").write_text(html,encoding="utf-8")
     print(f"Generated {len(chapters)} chapter(s), {page_n} pages, web edition and cumulative PDF.")
 

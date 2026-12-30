@@ -53,7 +53,7 @@ for (const requiredFile of ['build/which-tool/guide/index.html', 'build/which-to
   if (!fs.existsSync(requiredFile)) errors.push(`Missing built Which Tool asset ${requiredFile}`);
 }
 
-for (const asset of ['styles.css', 'downloads/chapter-01.pdf', 'downloads/ai-os-field-guide.pdf', 'templates/starting-point-assessment.md', 'templates/first-context-experiment.md', 'chapters/01-design-your-ai-os.md']) {
+for (const asset of ['styles.css', 'downloads/chapter-01.pdf', 'downloads/ai-os-field-guide.pdf', 'templates/working-manual-interview.md', 'templates/session-closeout.md', 'templates/starting-point-assessment.md', 'templates/first-context-experiment.md', 'chapters/01-design-your-ai-os.md']) {
   if (!fs.existsSync('build/ai-operating-system/' + asset)) errors.push('Missing AI OS field guide asset ' + asset);
 }
 if (!fs.existsSync('build/index.html')) errors.push('Missing Docusaurus root build/index.html');

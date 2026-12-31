@@ -10,7 +10,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Fueled by Chaos & Coffee',
+  title: 'coffee & chaos.',
   tagline: 'Making sense of AI, work, and everything breaking in between',
   favicon: 'img/favicon.ico',
 
@@ -71,7 +71,7 @@ const config = {
         respectPrefersColorScheme: true,
       },
       navbar: {
-        title: 'Fueled by Chaos & Coffee',
+        title: 'coffee & chaos.',
         items: [
           {to: '/blog', label: 'Blog', position: 'right'},
           {to: '/resources', label: 'Projects & Resources', position: 'right'},

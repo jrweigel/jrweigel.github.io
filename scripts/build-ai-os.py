@@ -76,7 +76,7 @@ def setup(c, chapter, mode, n, global_n):
     rect(c,42,76,120,23,ACCENTS[(n-1)%len(ACCENTS)],INK)
     label(c,49,82,f"{chapter:02d} / {mode}")
     line(c,42,817,666,817,INK,.8)
-    label(c,42,829,"COFFEE & CHAOS  /  VERSION 1.1")
+    label(c,42,829,"COFFEE & CHAOS  /  VERSION 1.2")
     text(c,570,826,f"PAGE {global_n:02d}",12,"Courier-Bold")
     text(c,42,842,"Prompts and worksheets: jrweigel.github.io/ai-operating-system",9,"Courier",PURPLE)
     c.linkURL(URL,(42,H-853,450,H-839),relative=0,thickness=0)
@@ -176,7 +176,7 @@ def page3(c,headline,blocks):
     label(c,42,y,groups[0][0]); y+=20
     y=para(c,42,y,624,groups[0][1][0],14,17.5)+13
     # The exact interview prompt is readable and copyable; download from site.
-    h=310
+    h=278
     rect(c,42,y,624,h,"#F6F0E6",INK)
     rect(c,42,y,624,28,PURPLE,INK)
     label(c,54,y+9,groups[1][0],"#FFFFFF")
@@ -268,7 +268,7 @@ def main():
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A practical, tool-agnostic field guide to building AI capabilities that evolve with you."><title>Creating Your AI Operating System | Coffee &amp; Chaos</title><link rel="stylesheet" href="styles.css"></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-nav"><a class="brand" href="/">Fueled by Chaos &amp; Coffee</a><nav aria-label="Main navigation"><a href="/blog">Blog</a><a href="/resources">Projects &amp; Resources</a><a href="/about">About</a></nav></header>
-<main id="main"><section class="hero window"><div class="bar"><span>COFFEE &amp; CHAOS / FIELD GUIDE</span><span aria-hidden="true">▪ ▪ ▪</span></div><div class="hero-inner"><div><p class="eyebrow">A living field guide · Version 1.1</p><h1>Creating your <em>AI operating system.</em></h1><p class="intro">Build AI capabilities that evolve with you, not a collection of tools that you have to keep rebuilding.</p><div class="actions"><a class="button" href="#chapters">Start reading</a><a class="button secondary" href="downloads/ai-os-field-guide.pdf" download>Download the field guide (PDF)</a></div></div><div class="desktop" aria-hidden="true"><div class="folder mint">CONTEXT</div><div class="folder gold">PROJECTS</div><div class="folder pink">CAPABILITIES</div><div class="folder lilac">STANDARDS</div><div class="folder mint">DELEGATION</div><div class="desktop-line">↻ LEARN / UPDATE / RETAIN</div></div></div></section>
+<main id="main"><section class="hero window"><div class="bar"><span>COFFEE &amp; CHAOS / FIELD GUIDE</span><span aria-hidden="true">▪ ▪ ▪</span></div><div class="hero-inner"><div><p class="eyebrow">A living field guide · Version 1.2</p><h1>Creating your <em>AI operating system.</em></h1><p class="intro">Build AI capabilities that evolve with you, not a collection of tools that you have to keep rebuilding.</p><div class="actions"><a class="button" href="#chapters">Start reading</a><a class="button secondary" href="downloads/ai-os-field-guide.pdf" download>Download the field guide (PDF)</a></div></div><div class="desktop" aria-hidden="true"><div class="folder mint">CONTEXT</div><div class="folder gold">PROJECTS</div><div class="folder pink">CAPABILITIES</div><div class="folder lilac">STANDARDS</div><div class="folder mint">DELEGATION</div><div class="desktop-line">↻ LEARN / UPDATE / RETAIN</div></div></div></section>
 <section id="chapters" class="catalog" aria-labelledby="catalog-title"><div><h2 id="catalog-title">Chapters</h2><p>Each installment contains a mental model, design choices and a concrete exercise. The cumulative PDF grows as chapters are released.</p></div><div class="chapter-grid">'''+''.join(cards)+'''</div></section>
 <section class="toolkit window"><div class="bar"><span>STARTER PROMPTS AND WORKSHEETS</span></div><div class="window-body"><h2>Put it into practice</h2><p>Use the interview to create your working manual. Use the closeout prompt to carry useful learning forward into your system. The worksheets are optional aids.</p><div class="downloads"><a href="templates/working-manual-interview.md" download><strong>Working manual interview prompt</strong><span>Markdown ↓</span></a><a href="templates/session-closeout.md" download><strong>Session closeout prompt</strong><span>Markdown ↓</span></a><a href="templates/starting-point-assessment.md" download><strong>Starting-point assessment (optional)</strong><span>Markdown ↓</span></a><a href="templates/first-context-experiment.md" download><strong>First context experiment (optional)</strong><span>Markdown ↓</span></a></div></div></section>'''+''.join(html_chapters)+'''<aside class="evidence"><strong>About this guide.</strong> It is informed by firsthand work building, testing and maintaining AI systems. The Chapter 1 exercise has not been broadly validated. Use your own results to guide decisions. <a href="CHANGELOG.md">Release notes</a></aside></main><footer><a href="/">Coffee &amp; Chaos</a><span>Written by Jen · Built to evolve</span></footer></body></html>'''
     (BASE/"index.html").write_text(html,encoding="utf-8")

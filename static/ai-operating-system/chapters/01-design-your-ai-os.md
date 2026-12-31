@@ -22,11 +22,11 @@ An AI operating system is the way you organize the knowledge, context, capabilit
 
 Start with one piece. Build habits you don't have yet, and improve the system as you work.
 
-- **Personal context:** A working manual: role, priorities, voice, preferences and judgment. Update it as you learn and your responsibilities change.
-- **Projects:** Objectives, sources, decisions, status and next steps. Keep them current throughout active work; archive completed projects.
-- **Capabilities:** Build reusable habits you may not have yet: prepare a meeting brief beforehand, then capture decisions and actions afterward.
-- **Standards:** Define what good looks like. Prep: surface the decision and open questions. Recap: verify decisions, owners and deadlines against notes; flag gaps.
-- **Delegation:** Decide what to lead, collaborate on or delegate. AI drafts the recap; you verify decisions and confirm commitments.
+- **Personal context:** Your working manual: role, priorities and preferences. Examples: writing voice, decision criteria and how you like feedback. Update as you learn.
+- **Projects:** Living records of goals, sources, decisions and next steps, e.g., a product launch, job search or home renovation. Update while active; archive when done.
+- **Capabilities:** Build repeatable ways to work: prepare meeting briefs and recaps, synthesize research, draft status updates or plan your week.
+- **Standards:** Define what good looks like: prep briefs surface decisions needed; recaps verify decisions, owners and deadlines; research cites sources; drafts fit the audience.
+- **Delegation:** Choose what to own, collaborate on or delegate. AI drafts updates or compares options; you verify facts, make decisions and confirm commitments.
 
 ### Make learning cumulative
 
@@ -42,7 +42,7 @@ Start with an AI-led interview, not a blank template. Allow 20-30 minutes for a 
 
 ### Before you start
 
-Choose an approved, accessible home for your manual outside the conversation. If you can, save the original request and output from a real task to compare later.
+Choose an approved, accessible home outside the chat: somewhere safe and permitted to store information about you and your work. Consider cloud storage for cross-device access or local storage for offline work, following applicable data rules. Verify your primary approved AI tools can reach the files directly or via permitted attachments. If possible, save a real task's request and output to compare later.
 
 ### Working manual interview prompt
 

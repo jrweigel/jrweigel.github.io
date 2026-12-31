@@ -1,5 +1,5 @@
 # AI OS — starting-point assessment
-Chapter 1 · Coffee & Chaos · Version 1.1
+Chapter 1 · Coffee & Chaos · Version 1.2
 
 Use this alone or ask an approved AI tool to interview you. Keep personal and work information separate. Do not submit confidential material to a tool without appropriate approval.
 
@@ -27,10 +27,10 @@ Mark Not yet / Sometimes / Consistently. This is not a maturity score. Prioritiz
 
 ## Choose a home for the knowledge
 
-Consider local folders, approved cloud storage or an existing shared knowledge system.
+Choose somewhere safe and permitted to store information about yourself and your work. Consider local folders, approved cloud storage or an existing shared knowledge system, depending on the work and applicable data rules.
 - Candidate location:
 - Can I review, update and export files?
-- Which approved AI tools can read it? Verify access; don't assume.
+- Which primary approved AI tools can reach it, directly or via an attachment? Test access; don't assume.
 - Who else can access it? What information must be excluded?
 - How will I find the current version again?
 

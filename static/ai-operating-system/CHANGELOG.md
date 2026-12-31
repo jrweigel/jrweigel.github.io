@@ -1,5 +1,9 @@
 # AI OS field guide release notes
 
+## 1.2 — Chapter 1 review revision
+- Define a safe, permitted storage home; consider cloud vs. local storage and verify primary AI tool access.
+- Broaden the examples across all five building blocks beyond a meeting-focused workflow.
+
 ## 1.1 — Chapter 1 review revision
 - Treat the AI OS as a continuously improving system with cross-tool session closeout, review and verified write-back.
 - Make active project maintenance and archiving explicit; explain meeting preparation, recap and standards.

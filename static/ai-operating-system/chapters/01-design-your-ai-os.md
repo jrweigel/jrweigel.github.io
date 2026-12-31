@@ -42,7 +42,7 @@ Start with an AI-led interview, not a blank template. Allow 20-30 minutes for a 
 
 ### Before you start
 
-Choose an approved, accessible home outside the chat: somewhere safe and permitted to store information about you and your work. Consider cloud storage for cross-device access or local storage for offline work, following applicable data rules. Verify your primary approved AI tools can reach the files directly or via permitted attachments. If possible, save a real task's request and output to compare later.
+Choose an approved, accessible home outside the chat: somewhere safe and permitted to store information about you and your work. Consider cloud storage for cross-device access or local storage for offline work, following applicable data rules. Verify your primary approved AI tools can reach the files directly or via permitted attachments. If possible, save a real task's request and first AI response before adding your manual.
 
 ### Working manual interview prompt
 
@@ -55,7 +55,7 @@ Draft a self-contained Markdown working manual with clear sections. Flag gaps an
 ### Put it to work
 
 - **Review and save:** Correct assumptions, keep the useful context, and verify the saved file.
-- **Test:** Repeat the request in a fresh conversation with the same tool/model; reference or attach the saved manual. Compare relevance, accuracy and rework.
+- **Test:** In a new chat with the same tool/model, give AI the original request and sources plus your manual. Compare first drafts for accuracy, relevance and rework. See the optional exercise.
 - **Keep learning:** After meaningful sessions, use the closeout prompt on page 2 to propose and retain useful improvements.
 
 Next: give your projects a home.

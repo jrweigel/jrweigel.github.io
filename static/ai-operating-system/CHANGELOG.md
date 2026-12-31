@@ -1,5 +1,9 @@
 # AI OS field guide release notes
 
+## 1.4 — Chapter 1 review revision
+- Rewrite the optional first context experiment as a plain-language, before-and-after test with a concrete weekly update example. Explain what to keep constant and how to learn from the comparison.
+- Clarify the test instructions on page 3 and rename the resource on the web edition.
+
 ## 1.3 — Chapter 1 review revision
 - Clarify the personal context example and that the series will explore each building block in depth, starting with personal context.
 - Distinguish the copyable prompts from optional exercises and link directly to the Chapter 1 resources.

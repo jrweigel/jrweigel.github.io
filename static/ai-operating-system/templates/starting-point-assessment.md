@@ -1,5 +1,5 @@
 # AI OS — starting-point assessment
-Chapter 1 · Coffee & Chaos · Version 1.3
+Chapter 1 · Coffee & Chaos · Version 1.4
 
 Use this alone or ask an approved AI tool to interview you. Keep personal and work information separate. Do not submit confidential material to a tool without appropriate approval.
 
@@ -36,4 +36,4 @@ Choose somewhere safe and permitted to store information about yourself and your
 
 ## Next action
 
-Use the working manual interview prompt to create your initial manual. Optionally run the first context experiment with the chosen activity. At session closeout, route useful learning to the manual or active project and verify any updates.
+Use the working manual interview prompt to create your initial manual. Optionally try the before-and-after working manual test with the chosen activity. At session closeout, route useful learning to the manual or active project and verify any updates.

@@ -235,7 +235,8 @@ def main():
     html_chapters=[]
     cards=[]
     page_n=0
-    for i,path in enumerate(chapters,1):
+    for path in chapters:
+        i=int(path.name[:2])
         title,sections=parse(path)
         pdf=downloads/f"chapter-{i:02d}.pdf"
         c=canvas.Canvas(str(pdf),pagesize=(W,H),pageCompression=1,invariant=1)
@@ -250,8 +251,9 @@ def main():
             c.showPage()
         c.save()
         writer.append(str(pdf))
-        cards.append(f'<a class="chapter-card" href="#chapter-{i:02d}"><span>CHAPTER {i:02d}</span><strong>{escape(title.split(": ",1)[1])}</strong><span>Read chapter &#8594;</span></a>')
-        html_chapters.append(f'<article id="chapter-{i:02d}" class="chapter"><header class="chapter-header"><h2>{escape(title)}</h2><div class="actions"><a class="button" href="downloads/{pdf.name}" download>Download chapter PDF</a><a class="plain" href="chapters/{path.name}" download>Markdown source</a></div></header>'+''.join(f'<section class="window"><div class="bar"><span>{escape(mode)}</span><span aria-hidden="true">▪ ▪ ▪</span></div><div class="window-body"><h3 class="headline">{escape(headline)}</h3>{html_blocks(blocks)}</div></section>' for mode,headline,blocks in sections)+'</article>')
+        card_title=re.sub(r"^Chapter\s+\d+:\s*", "", title, flags=re.IGNORECASE)
+        cards.append(f'<a class="chapter-card" href="#chapter-{i:02d}"><span>CHAPTER {i:02d}</span><strong>{escape(card_title)}</strong><span>Read chapter &#8594;</span></a>')
+        html_chapters.append(f'<article id="chapter-{i:02d}" class="chapter"><header class="chapter-header"><h2>{escape(title)}</h2><div class="actions"><a class="button" href="downloads/{pdf.name}" download>Download chapter PDF</a><a class="plain" href="chapters/{path.name}" download>Markdown source</a></div></header>'+''.join(f'<section class="window{" window--build" if mode.strip().lower()=="build" else ""}"><div class="bar"><span>{escape(mode)}</span><span aria-hidden="true">▪ ▪ ▪</span></div><div class="window-body"><h3 class="headline">{escape(headline)}</h3>{html_blocks(blocks)}</div></section>' for mode,headline,blocks in sections)+'</article>')
     # The actual prompt text comes from the chapter, so downloads cannot drift.
     _, first_sections=parse(chapters[0])
     for section_idx, group_title, filename in [

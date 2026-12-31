@@ -4,7 +4,7 @@ import {PrimaryLink, TextLink, Portrait, styles} from '../components/Editorial';
 
 export default function About() {
   return (
-    <Layout title="About" description="Meet Jen: builder, lifelong learner, and the writer behind Fueled by Chaos & Coffee.">
+    <Layout title="About" description="Meet Jen: builder, lifelong learner, and the writer behind coffee & chaos..">
       <main className={styles.page}>
         <section className={styles.aboutHero + ' ' + styles.aboutStoryHero}>
           <Portrait />

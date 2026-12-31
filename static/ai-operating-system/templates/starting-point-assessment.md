@@ -1,5 +1,5 @@
 # AI OS — starting-point assessment
-Chapter 1 · Coffee & Chaos · Version 1.2
+Chapter 1 · Coffee & Chaos · Version 1.3
 
 Use this alone or ask an approved AI tool to interview you. Keep personal and work information separate. Do not submit confidential material to a tool without appropriate approval.
 

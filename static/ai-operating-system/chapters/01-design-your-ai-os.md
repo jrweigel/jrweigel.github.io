@@ -20,11 +20,11 @@ An AI operating system is the way you organize the knowledge, context, capabilit
 
 ## Design | Five building blocks. One evolving system.
 
-Start with one piece. Build habits you don't have yet, and improve the system as you work.
+Each block gets a deeper dive in this series. Chapter 1 starts with personal context.
 
-- **Personal context:** Your working manual: role, priorities and preferences. Examples: writing voice, decision criteria and how you like feedback. Update as you learn.
+- **Personal context:** Your working manual: responsibilities, goals, recurring work, communication style and how you make decisions. Update as your work evolves.
 - **Projects:** Living records of goals, sources, decisions and next steps, e.g., a product launch, job search or home renovation. Update while active; archive when done.
-- **Capabilities:** Build repeatable ways to work: prepare meeting briefs and recaps, synthesize research, draft status updates or plan your week.
+- **Capabilities:** Build repeatable habits, even ones you don't have yet: prepare meeting briefs and recaps, synthesize research, draft status updates or plan your week.
 - **Standards:** Define what good looks like: prep briefs surface decisions needed; recaps verify decisions, owners and deadlines; research cites sources; drafts fit the audience.
 - **Delegation:** Choose what to own, collaborate on or delegate. AI drafts updates or compares options; you verify facts, make decisions and confirm commitments.
 

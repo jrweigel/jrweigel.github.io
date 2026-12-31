@@ -1,5 +1,9 @@
 # AI OS field guide release notes
 
+## 1.3 — Chapter 1 review revision
+- Clarify the personal context example and that the series will explore each building block in depth, starting with personal context.
+- Distinguish the copyable prompts from optional exercises and link directly to the Chapter 1 resources.
+
 ## 1.2 — Chapter 1 review revision
 - Define a safe, permitted storage home; consider cloud vs. local storage and verify primary AI tool access.
 - Broaden the examples across all five building blocks beyond a meeting-focused workflow.
